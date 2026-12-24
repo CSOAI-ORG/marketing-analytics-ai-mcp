@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "marketing-analytics-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "AI-powered marketing analytics ai MCP server for agents. Supports campaign roi, ab test analyze, funnel optimizer. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-marketing-analytics-ai-mcp = "server:main"
-marketing_analytics_ai_mcp = "server:main"
+marketing-analytics-ai-mcp = "marketing_analytics_ai_mcp.server:main"
+marketing_analytics_ai_mcp = "marketing_analytics_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["marketing_analytics_ai_mcp"]
